@@ -3,4 +3,4 @@
 Welcome to the test wiki!
 [jjj.docx](https://github.com/user-attachments/files/19910197/jjj.docx)
 
-[Descarca documentatia tehnica](../docs/Testwiki.docx)
+[Descarca documentatia tehnica](..jjj.docx)
